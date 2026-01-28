@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hi, I’m Sumeiya 👋
 
-<!--
-**Sumeiya-Abass/Sumeiya-Abass** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Business Information Technology (BBIT) student with a growing focus on:
+- Data Analytics
+- Networking fundamentals
+- Practical, hands-on learning
 
-Here are some ideas to get you started:
+### 🔧 Skills I’m building
+- Data Analytics (Excel, SQL basics, dashboards)
+- Networking (Cisco fundamentals, LAN/WAN concepts)
+- Documentation & problem-solving
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 What you’ll find here
+- Learning projects
+- Practice labs and exercises
+- Small projects showing progress over time
+
+### 🎯 Current focus
+- Strengthening analytics foundations
+- Building solid networking basics
+- Creating consistent proof of work
