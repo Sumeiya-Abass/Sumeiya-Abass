@@ -1,14 +1,12 @@
 ## Hi, I’m Sumeiya 👋
 
-I’m a Business Information Technology (BBIT) student with a growing focus on:
-- Data Analytics
-- Networking fundamentals
-- Practical, hands-on learning
+I’m a Business Information Technology (BBIT) student with a growing focus on Data Analytics
 
 ### 🔧 Skills I’m building
-- Data Analytics (Excel, SQL basics, dashboards)
-- Networking (Cisco fundamentals, LAN/WAN concepts)
-- Documentation & problem-solving
+- Excel
+- SQL
+- PowerBi
+- Python
 
 ### 📂 What you’ll find here
 - Learning projects
@@ -17,5 +15,5 @@ I’m a Business Information Technology (BBIT) student with a growing focus on:
 
 ### 🎯 Current focus
 - Strengthening analytics foundations
-- Building solid networking basics
+- Getting experience in websites like Forge
 - Creating consistent proof of work
